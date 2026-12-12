@@ -50,6 +50,7 @@
     margin: 60px auto 0;
     outline: none;
     padding: 10px 36px;
+    cursor: pointer;
     transition: background-color $transition-300, color $transition-300, border-color $transition-300;
 
     @include vp-1023 {

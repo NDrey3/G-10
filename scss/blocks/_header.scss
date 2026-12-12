@@ -28,7 +28,7 @@
   }
 
   &__logo-icon {
-    height: 19opx;
+    height: 19px;
     width: 354px;
 
     @media (max-width: 1300px) {
@@ -67,6 +67,7 @@
     &:hover,
     &:focus-visible {
       color: $color-dim-gray;
+      outline: none;
     }
   }
 

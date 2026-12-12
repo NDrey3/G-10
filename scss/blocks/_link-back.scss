@@ -6,7 +6,13 @@
   line-height: 24px;
   font-weight: 300;
 
+  &:hover &__text,
+  &:focus-visible &__text {
+    color: $color-blue;
+  }
+
   &__text {
     color: $color-suva-grey;
+    transition: color $transition-300;
   }
 }

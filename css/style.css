@@ -415,8 +415,12 @@ textarea {
   line-height: 24px;
   font-weight: 300;
 }
+.link-back:hover .link-back__text, .link-back:focus-visible .link-back__text {
+  color: #1919EF;
+}
 .link-back__text {
   color: #8B8B8B;
+  transition: color ease-in 0.3s;
 }
 
 .header {
@@ -451,7 +455,7 @@ textarea {
   }
 }
 .header__logo-icon {
-  height: 19opx;
+  height: 19px;
   width: 354px;
 }
 @media (max-width: 1300px) {
@@ -491,6 +495,7 @@ textarea {
 }
 .header__social-link:hover, .header__social-link:focus-visible {
   color: #737373;
+  outline: none;
 }
 @media (max-width: 1023px) {
   .header__burger {
@@ -508,6 +513,16 @@ textarea {
   align-items: center;
   justify-content: center;
   position: relative;
+  cursor: pointer;
+}
+.burger::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 42px;
+  height: 42px;
 }
 @media (max-width: 1023px) {
   .burger {
@@ -544,6 +559,7 @@ textarea {
   line-height: 20px;
   position: relative;
   text-transform: uppercase;
+  outline: none;
 }
 .main-nav__link:hover::after, .main-nav__link:focus-visible::after {
   opacity: 1;
@@ -928,6 +944,9 @@ textarea {
 }
 
 .article-aside {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
   position: sticky;
   top: 50px;
 }
@@ -940,6 +959,7 @@ textarea {
 }
 .article-aside__back {
   margin: 0 0 32px 0;
+  outline: none;
 }
 @media (max-width: 1023px) {
   .article-aside__back {
@@ -948,11 +968,12 @@ textarea {
 }
 .article-aside__title {
   border-top: 1px solid #E4E4E4;
+  width: 100%;
   font-size: 16px;
   font-weight: 300;
   line-height: 26px;
-  margin: 0 0 40px 0;
-  padding: 29px 0 0 0;
+  margin: 0 0 8px 0;
+  padding: 32px 0 0 0;
   text-transform: uppercase;
 }
 @media (max-width: 1023px) {
@@ -967,10 +988,14 @@ textarea {
     display: none;
   }
 }
+.article-aside__inner {
+  width: 100%;
+}
 .article-aside__list {
   counter-reset: aside-list 0;
   display: flex;
   flex-direction: column;
+  align-items: start;
   gap: 16px;
   list-style: none;
   margin: 0 0 32px;
@@ -985,9 +1010,10 @@ textarea {
   counter-increment: aside-list 1;
   padding: 0 0 0 32px;
   position: relative;
+  color: #737373;
+  transition: color ease-in 0.3s;
 }
 .article-aside__item::before {
-  color: #737373;
   content: counter(aside-list) ".";
   font-size: 13px;
   left: 0;
@@ -995,12 +1021,19 @@ textarea {
   position: absolute;
   top: 0;
 }
+.article-aside__item:hover {
+  color: #000000;
+}
 .article-aside__link {
   color: #737373;
   display: flex;
   font-size: 13px;
   line-height: 16px;
   transition: color ease-in 0.3s;
+}
+.article-aside__link:hover, .article-aside__link:focus-visible {
+  color: #000000;
+  outline: none;
 }
 @media (max-width: 1023px) {
   .article-aside__inner {
@@ -1175,7 +1208,6 @@ textarea {
   margin-top: 0;
   margin-bottom: 40px;
   color: #000000;
-  height: 104px;
 }
 @media (max-width: 1023px) {
   .footer__title {
@@ -1509,6 +1541,7 @@ textarea {
   margin: 60px auto 0;
   outline: none;
   padding: 10px 36px;
+  cursor: pointer;
   transition: background-color ease-in 0.3s, color ease-in 0.3s, border-color ease-in 0.3s;
 }
 @media (max-width: 1023px) {
