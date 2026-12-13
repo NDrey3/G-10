@@ -866,7 +866,7 @@ textarea {
 }
 @media (max-width: 1023px) {
   .article__blockquote-inner {
-    margin: 0 0 25px 0;
+    margin: 0 0 27px 0;
   }
 }
 @media (max-width: 767px) {
@@ -881,12 +881,19 @@ textarea {
   line-height: 26px;
   font-weight: 500;
   margin: 0;
+  padding: 0;
+}
+@media (max-width: 1023px) {
+  .article__blockquote-name {
+    padding: 8px 0 0 0;
+  }
 }
 @media (max-width: 767px) {
   .article__blockquote-name {
     font-size: 14px;
     line-height: 20px;
     margin: 16px 0 0 0;
+    padding: 0;
   }
 }
 .article__blockquote-position {
@@ -949,11 +956,12 @@ textarea {
   align-items: start;
   position: sticky;
   top: 50px;
+  width: 100%;
 }
 @media (max-width: 1023px) {
   .article-aside {
     position: relative;
-    width: 100%;
+    width: auto;
     top: unset;
   }
 }
@@ -991,6 +999,11 @@ textarea {
 .article-aside__inner {
   width: 100%;
 }
+@media (max-width: 1023px) {
+  .article-aside__inner {
+    width: auto;
+  }
+}
 .article-aside__list {
   counter-reset: aside-list 0;
   display: flex;
@@ -998,7 +1011,7 @@ textarea {
   align-items: start;
   gap: 16px;
   list-style: none;
-  margin: 0 0 32px;
+  margin: 0 0 28px;
   padding: 0;
 }
 @media (max-width: 1023px) {
