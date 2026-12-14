@@ -36,16 +36,12 @@
     position: absolute;
     z-index: 1;
     top: -80px;
-    right: -48px;
+    right: -30px;
     width: 228px;
     height: 228px;
     object-fit: contain;
     pointer-events: none;
     transition: transform $transition-300;
-
-    @media (max-width: 1299px) {
-      right: -30px;
-    }
 
     @include vp-1023 {
       top: -48px;
