@@ -1568,6 +1568,38 @@ textarea {
   color: #ffffff;
 }
 
+.custom-checkbox__label {
+  align-items: center;
+  background-color: transparent;
+  border: 1px solid #737373;
+  border-radius: 4px;
+  color: #737373;
+  cursor: pointer;
+  display: flex;
+  font-size: 12px;
+  font-weight: 400;
+  justify-content: center;
+  line-height: 14px;
+  padding: 8px 10px;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  transition: background-color ease-in 0.3s, color ease-in 0.3s, border-color ease-in 0.3s;
+}
+@media (max-width: 1023px) {
+  .custom-checkbox__label {
+    padding: 7px 9px;
+  }
+}
+.custom-checkbox__field:hover + .custom-checkbox__label {
+  background-color: #737373;
+  color: #ffffff;
+}
+.custom-checkbox__field:checked + .custom-checkbox__label {
+  color: #1919EF;
+  border: 1px solid #1919EF;
+}
+
 .card-article {
   position: relative;
   display: flex;
