@@ -107,8 +107,8 @@
     &:focus-visible,
     &:hover {
       text-decoration-color: $color-blue;
+      outline: none;
     }
-
   }
 
   &__contacts {
@@ -207,9 +207,10 @@
       background-color: $color-black;
     }
 
-
     &:focus-visible,
     &:hover {
+      outline: none;
+
       &::before {
         transform: translateY(0);
         opacity: 1;

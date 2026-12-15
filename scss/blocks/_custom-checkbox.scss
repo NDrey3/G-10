@@ -23,7 +23,8 @@
     }
   }
 
-  &__field:hover+&__label {
+  &__field:hover+&__label,
+  &__field:focus-visible+&__label {
     background-color: $color-dim-gray;
     color: $color-white;
   }
